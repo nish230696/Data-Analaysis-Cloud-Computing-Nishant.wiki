@@ -1,0 +1,1 @@
+This repository showcases an AWS-based data analytics platform for processing and analyzing the "Issued Building Permits" dataset provided by the City of Vancouver Open Data portal. The project demonstrates end-to-end data analytics, including data ingestion, profiling, cleaning, and pipeline design, to derive insights from building permit records for Downtown Vancouver in 2024.
